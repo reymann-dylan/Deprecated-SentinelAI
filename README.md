@@ -1,4 +1,4 @@
-# Sentinel AI pour Microsoft Word
+# [deprecated] | Sentinel AI pour Microsoft Word
 
 <img align="right" width="350" alt="Capture d'écran de Sentinel AI" src="https://github.com/user-attachments/assets/3e944397-9a49-4791-b745-cb96c6849b2e" />
 
